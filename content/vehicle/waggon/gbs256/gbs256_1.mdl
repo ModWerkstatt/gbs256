@@ -483,7 +483,7 @@ return {
 				entrances = { },
 				filterTags = { "default", },
 				groupFileName = "menu_gbs256.mdl",
-				loadSpeed = 2,
+				loadSpeed = 4,
 				transportModes = { "TRAIN", "ELECTRIC_TRAIN", },
 			},
 		},
